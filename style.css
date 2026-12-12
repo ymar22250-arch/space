@@ -1,0 +1,120 @@
+/* ===== الأساسيات ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  background: #1d0f4a;
+  color: #e9e4ff;
+  line-height: 1.8;
+}
+
+a { color: #9898f9; text-decoration: none; }
+a:hover { color: #ffffff; text-decoration: underline; }
+
+/* ===== القائمة العلوية ===== */
+.navbar {
+  background: #130a33;
+  padding: 12px 20px;
+  text-align: center;
+  border-bottom: 2px solid #3a2a7a;
+}
+.navbar a {
+  display: inline-block;
+  margin: 0 12px;
+  padding: 6px 16px;
+  border-radius: 6px;
+  color: #e9e4ff;
+}
+.navbar a:hover,
+.navbar a.active { background: #3a2a7a; text-decoration: none; }
+
+/* ===== الحاوية ===== */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1, h2 { color: #9898f9; }
+h1 { text-align: center; margin-bottom: 4px; }
+.subtitle { text-align: center; margin-top: 0; }
+
+/* ===== الجداول ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  background: #2a1a63;
+}
+th, td {
+  border: 1px solid #4b3a96;
+  padding: 10px;
+  text-align: center;
+}
+th { background: #3a2a7a; color: #ffffff; }
+td img { width: 60px; height: 60px; object-fit: cover; border-radius: 50%; }
+
+/* ===== أقسام الكواكب ===== */
+.planet {
+  background: #24145a;
+  border: 1px solid #4b3a96;
+  border-radius: 10px;
+  padding: 16px;
+  margin: 24px 0;
+  text-align: center;
+}
+.planet img {
+  max-width: 100%;
+  width: 280px;
+  border-radius: 8px;
+  border: 2px solid #4b3a96;
+}
+.planet img:hover { border-color: #9898f9; }
+.planet table { max-width: 500px; margin-right: auto; margin-left: auto; }
+.top-link { display: inline-block; margin-top: 8px; font-size: 14px; }
+
+/* ===== الفورم ===== */
+form {
+  max-width: 500px;
+  margin: 20px auto;
+  background: #24145a;
+  border: 1px solid #4b3a96;
+  border-radius: 10px;
+  padding: 20px;
+}
+label { display: block; margin-bottom: 4px; }
+input[type="text"],
+input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #4b3a96;
+  border-radius: 6px;
+  background: #1d0f4a;
+  color: #ffffff;
+  font-family: inherit;
+}
+input:focus { outline: 2px solid #9898f9; }
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #6c5ce7;
+  color: #ffffff;
+  font-size: 16px;
+  font-family: inherit;
+  cursor: pointer;
+}
+button:hover { background: #8577f0; }
+
+/* ===== التذييل ===== */
+footer {
+  text-align: center;
+  font-size: 13px;
+  padding: 16px 20px 30px;
+  border-top: 1px solid #3a2a7a;
+  max-width: 900px;
+  margin: 0 auto;
+}
